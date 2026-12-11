@@ -1,0 +1,1182 @@
+[
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 30879625845039047554331341968982777462077978463870668143693454381242934377044,
+    "full_name": "sram_ctrl_ret:0.sram_ctrl_csr_mem_rw_with_rand_reset.30879625845039047554331341968982777462077978463870668143693454381242934377044",
+    "qual_name": "0.sram_ctrl_csr_mem_rw_with_rand_reset.30879625845039047554331341968982777462077978463870668143693454381242934377044",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/0.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 30879625845039047554331341968982777462077978463870668143693454381242934377044 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=30879625845039047554331341968982777462077978463870668143693454381242934377044 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=30879625845039047554331341968982777462077978463870668143693454381242934377044 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/0.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/0.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/0.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 72767598839616331904676259885549946826818278973826355366715530000158123520204,
+    "full_name": "sram_ctrl_ret:1.sram_ctrl_csr_mem_rw_with_rand_reset.72767598839616331904676259885549946826818278973826355366715530000158123520204",
+    "qual_name": "1.sram_ctrl_csr_mem_rw_with_rand_reset.72767598839616331904676259885549946826818278973826355366715530000158123520204",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/1.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 72767598839616331904676259885549946826818278973826355366715530000158123520204 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=72767598839616331904676259885549946826818278973826355366715530000158123520204 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=72767598839616331904676259885549946826818278973826355366715530000158123520204 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/1.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/1.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/1.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 66703263745661600580603598725688243634327987554352029051999962006009691626958,
+    "full_name": "sram_ctrl_ret:10.sram_ctrl_csr_mem_rw_with_rand_reset.66703263745661600580603598725688243634327987554352029051999962006009691626958",
+    "qual_name": "10.sram_ctrl_csr_mem_rw_with_rand_reset.66703263745661600580603598725688243634327987554352029051999962006009691626958",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/10.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 66703263745661600580603598725688243634327987554352029051999962006009691626958 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=66703263745661600580603598725688243634327987554352029051999962006009691626958 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=66703263745661600580603598725688243634327987554352029051999962006009691626958 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/10.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/10.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/10.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 14200445770640243380263910513205189781002299676805272031119977441671469301900,
+    "full_name": "sram_ctrl_ret:11.sram_ctrl_csr_mem_rw_with_rand_reset.14200445770640243380263910513205189781002299676805272031119977441671469301900",
+    "qual_name": "11.sram_ctrl_csr_mem_rw_with_rand_reset.14200445770640243380263910513205189781002299676805272031119977441671469301900",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/11.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 14200445770640243380263910513205189781002299676805272031119977441671469301900 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=14200445770640243380263910513205189781002299676805272031119977441671469301900 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=14200445770640243380263910513205189781002299676805272031119977441671469301900 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/11.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/11.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/11.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 77155842683069983112379619370344460925951342559027378303516714241335909452907,
+    "full_name": "sram_ctrl_ret:12.sram_ctrl_csr_mem_rw_with_rand_reset.77155842683069983112379619370344460925951342559027378303516714241335909452907",
+    "qual_name": "12.sram_ctrl_csr_mem_rw_with_rand_reset.77155842683069983112379619370344460925951342559027378303516714241335909452907",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/12.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 77155842683069983112379619370344460925951342559027378303516714241335909452907 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=77155842683069983112379619370344460925951342559027378303516714241335909452907 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=77155842683069983112379619370344460925951342559027378303516714241335909452907 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/12.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/12.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/12.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 60983405244549868833301903724589106783249198506997313972450515010269833942047,
+    "full_name": "sram_ctrl_ret:13.sram_ctrl_csr_mem_rw_with_rand_reset.60983405244549868833301903724589106783249198506997313972450515010269833942047",
+    "qual_name": "13.sram_ctrl_csr_mem_rw_with_rand_reset.60983405244549868833301903724589106783249198506997313972450515010269833942047",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/13.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 60983405244549868833301903724589106783249198506997313972450515010269833942047 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=60983405244549868833301903724589106783249198506997313972450515010269833942047 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=60983405244549868833301903724589106783249198506997313972450515010269833942047 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/13.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/13.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/13.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 97176786092214123741829677643273785236190495716791588148142885965051623944007,
+    "full_name": "sram_ctrl_ret:14.sram_ctrl_csr_mem_rw_with_rand_reset.97176786092214123741829677643273785236190495716791588148142885965051623944007",
+    "qual_name": "14.sram_ctrl_csr_mem_rw_with_rand_reset.97176786092214123741829677643273785236190495716791588148142885965051623944007",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/14.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 97176786092214123741829677643273785236190495716791588148142885965051623944007 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=97176786092214123741829677643273785236190495716791588148142885965051623944007 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=97176786092214123741829677643273785236190495716791588148142885965051623944007 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/14.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/14.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/14.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 62275303932304848544315529271146529575231754892805295510140649252960063271854,
+    "full_name": "sram_ctrl_ret:15.sram_ctrl_csr_mem_rw_with_rand_reset.62275303932304848544315529271146529575231754892805295510140649252960063271854",
+    "qual_name": "15.sram_ctrl_csr_mem_rw_with_rand_reset.62275303932304848544315529271146529575231754892805295510140649252960063271854",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/15.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 62275303932304848544315529271146529575231754892805295510140649252960063271854 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=62275303932304848544315529271146529575231754892805295510140649252960063271854 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=62275303932304848544315529271146529575231754892805295510140649252960063271854 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/15.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/15.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/15.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 105144572076823696458709112530681249255071705818209729473691122846009786307451,
+    "full_name": "sram_ctrl_ret:2.sram_ctrl_csr_mem_rw_with_rand_reset.105144572076823696458709112530681249255071705818209729473691122846009786307451",
+    "qual_name": "2.sram_ctrl_csr_mem_rw_with_rand_reset.105144572076823696458709112530681249255071705818209729473691122846009786307451",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/2.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 105144572076823696458709112530681249255071705818209729473691122846009786307451 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=105144572076823696458709112530681249255071705818209729473691122846009786307451 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=105144572076823696458709112530681249255071705818209729473691122846009786307451 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/2.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/2.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/2.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 83060489874513549850759954003700226660902848322095409568609315773747418334751,
+    "full_name": "sram_ctrl_ret:3.sram_ctrl_csr_mem_rw_with_rand_reset.83060489874513549850759954003700226660902848322095409568609315773747418334751",
+    "qual_name": "3.sram_ctrl_csr_mem_rw_with_rand_reset.83060489874513549850759954003700226660902848322095409568609315773747418334751",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/3.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 83060489874513549850759954003700226660902848322095409568609315773747418334751 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=83060489874513549850759954003700226660902848322095409568609315773747418334751 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=83060489874513549850759954003700226660902848322095409568609315773747418334751 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/3.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/3.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/3.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 12342493006813645764777009844862775808767636082603559527182911710047372812252,
+    "full_name": "sram_ctrl_ret:4.sram_ctrl_csr_mem_rw_with_rand_reset.12342493006813645764777009844862775808767636082603559527182911710047372812252",
+    "qual_name": "4.sram_ctrl_csr_mem_rw_with_rand_reset.12342493006813645764777009844862775808767636082603559527182911710047372812252",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/4.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 12342493006813645764777009844862775808767636082603559527182911710047372812252 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=12342493006813645764777009844862775808767636082603559527182911710047372812252 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=12342493006813645764777009844862775808767636082603559527182911710047372812252 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/4.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/4.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/4.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 13691038954807603227940159372972501701308581566264400437317714106713316637113,
+    "full_name": "sram_ctrl_ret:5.sram_ctrl_csr_mem_rw_with_rand_reset.13691038954807603227940159372972501701308581566264400437317714106713316637113",
+    "qual_name": "5.sram_ctrl_csr_mem_rw_with_rand_reset.13691038954807603227940159372972501701308581566264400437317714106713316637113",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/5.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 13691038954807603227940159372972501701308581566264400437317714106713316637113 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=13691038954807603227940159372972501701308581566264400437317714106713316637113 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=13691038954807603227940159372972501701308581566264400437317714106713316637113 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/5.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/5.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/5.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 21890164011060695514195106778078367670675228837574779248199444392194157058549,
+    "full_name": "sram_ctrl_ret:6.sram_ctrl_csr_mem_rw_with_rand_reset.21890164011060695514195106778078367670675228837574779248199444392194157058549",
+    "qual_name": "6.sram_ctrl_csr_mem_rw_with_rand_reset.21890164011060695514195106778078367670675228837574779248199444392194157058549",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/6.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 21890164011060695514195106778078367670675228837574779248199444392194157058549 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=21890164011060695514195106778078367670675228837574779248199444392194157058549 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=21890164011060695514195106778078367670675228837574779248199444392194157058549 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/6.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/6.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/6.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 110086731744891236153612890165850078102054472225741256033809893502121695039504,
+    "full_name": "sram_ctrl_ret:7.sram_ctrl_csr_mem_rw_with_rand_reset.110086731744891236153612890165850078102054472225741256033809893502121695039504",
+    "qual_name": "7.sram_ctrl_csr_mem_rw_with_rand_reset.110086731744891236153612890165850078102054472225741256033809893502121695039504",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/7.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 110086731744891236153612890165850078102054472225741256033809893502121695039504 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=110086731744891236153612890165850078102054472225741256033809893502121695039504 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=110086731744891236153612890165850078102054472225741256033809893502121695039504 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/7.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/7.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/7.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 6918065027772946234996131901406546973574847828213277877506416696981916036977,
+    "full_name": "sram_ctrl_ret:8.sram_ctrl_csr_mem_rw_with_rand_reset.6918065027772946234996131901406546973574847828213277877506416696981916036977",
+    "qual_name": "8.sram_ctrl_csr_mem_rw_with_rand_reset.6918065027772946234996131901406546973574847828213277877506416696981916036977",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/8.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 6918065027772946234996131901406546973574847828213277877506416696981916036977 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=6918065027772946234996131901406546973574847828213277877506416696981916036977 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=6918065027772946234996131901406546973574847828213277877506416696981916036977 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/8.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/8.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/8.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "sram_ctrl_csr_mem_rw_with_rand_reset",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 39399193725570961537399251843904573963157834521243118833905381071940093730191,
+    "full_name": "sram_ctrl_ret:9.sram_ctrl_csr_mem_rw_with_rand_reset.39399193725570961537399251843904573963157834521243118833905381071940093730191",
+    "qual_name": "9.sram_ctrl_csr_mem_rw_with_rand_reset.39399193725570961537399251843904573963157834521243118833905381071940093730191",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [
+      "sram_ctrl_ret:cover_reg_top"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/9.sram_ctrl_csr_mem_rw_with_rand_reset/latest run_opts='+run_csr_mem_rw_with_rand_reset +test_timeout_ns=10000000000 +en_scb=0 +test_timeout_ns=1000000000 +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 39399193725570961537399251843904573963157834521243118833905381071940093730191 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=sram_ctrl_base_test +UVM_TEST_SEQ=sram_ctrl_common_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=39399193725570961537399251843904573963157834521243118833905381071940093730191 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=39399193725570961537399251843904573963157834521243118833905381071940093730191 --run-dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/9.sram_ctrl_csr_mem_rw_with_rand_reset/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=sram_ctrl_base_test uvm_test_seq=sram_ctrl_common_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/9.sram_ctrl_csr_mem_rw_with_rand_reset/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/9.sram_ctrl_csr_mem_rw_with_rand_reset/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "cover_reg_top",
+    "job_type": "CompileSim",
+    "target": "build",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": null,
+    "full_name": "sram_ctrl_ret:cover_reg_top",
+    "qual_name": "cover_reg_top",
+    "block": {
+      "name": "sram_ctrl",
+      "variant": "ret",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_123822",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa"
+    },
+    "dependencies": [],
+    "needs_all_dependencies_passing": true,
+    "weight": 5,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk build build_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -optimize' build_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top build_opts='+define+SRAM_SIZE_BYTES=2**12 +define+INSTR_EXEC=0 +define+NUM_PRINCE_ROUNDS_HALF=3 +define+UVM +define+UVM_NO_DEPRECATED +define+UVM_REGEX_NO_DPI +define+UVM_REG_ADDR_WIDTH=32 +define+UVM_REG_DATA_WIDTH=32 +define+UVM_REG_BYTENABLE_WIDTH=4 +define+SIMULATION +define+DUT_HIER=tb.dut -timescale 1ns/1ps -outdir /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/qrun.out -uvm -uvmhome /cadtools/mentor/Questa_2025.2/questasim/verilog_src/uvm-1.2 +incdir+/cadtools/mentor/Questa_2025.2/questasim/verilog_src/uvm-1.2/src /cadtools/mentor/Questa_2025.2/questasim/verilog_src/uvm-1.2/src/uvm_pkg.sv -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -mfcu -f /home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/fusesoc-work/lowrisc_dv_sram_ctrl_sim_0.1.scr -top sram_ctrl_bind -top sram_ctrl_cov_bind -top sec_cm_prim_onehot_check_bind -top sec_cm_prim_count_bind -top tb -voptargs=\"+acc=nr\" -ccflags \"-I/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/fusesoc-work/src/lowrisc_dv_verilator_memutil_dpi_0/cpp\" -ccflags \"-I/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/fusesoc-work/src/lowrisc_dv_verilator_memutil_dpi_scrambled_0/cpp\" -ccflags \"-I/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/fusesoc-work/src/lowrisc_dv_secded_enc_0\" -ccflags \"-I/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/fusesoc-work/src/lowrisc_dv_scramble_model_0\" -ccflags \"-I/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/fusesoc-work/src/lowrisc_dv_crypto_prince_ref_0.1\" -ldflags \"-lelf\"' post_build_cmds='' post_build_opts='' pre_build_cmds='' proj_root=/home/kthakkar/opentitan sv_flist_gen_cmd=fusesoc sv_flist_gen_dir=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/fusesoc-work sv_flist_gen_opts='--cores-root /home/kthakkar/opentitan/hw run --mapping=lowrisc:dv:mem_bkdr_util_hier:0.1 --mapping=lowrisc:prim_generic:all:0.1 --target=sim --work-root=/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/fusesoc-work --setup lowrisc:dv:sram_ctrl_sim:0.1'",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/sram_ctrl/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "sram_ctrl",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top",
+    "renew_odir": false,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/sram_ctrl_ret-sim-questa/cover_reg_top/build.log",
+    "pass_patterns": [],
+    "fail_patterns": [
+      "^## \\*\\* Error.*$",
+      "^\\*\\* Error.*$"
+    ]
+  }
+]

@@ -1,0 +1,1112 @@
+[
+  {
+    "name": "aes_b2b",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 105475664639140857409211904410160757288402267657353322404329239895491837155699,
+    "full_name": "aes_unmasked:0.aes_b2b.105475664639140857409211904410160757288402267657353322404329239895491837155699",
+    "qual_name": "0.aes_b2b.105475664639140857409211904410160757288402267657353322404329239895491837155699",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_b2b/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 105475664639140857409211904410160757288402267657353322404329239895491837155699 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_b2b_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=105475664639140857409211904410160757288402267657353322404329239895491837155699 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=105475664639140857409211904410160757288402267657353322404329239895491837155699 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_b2b/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_b2b_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_b2b/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_b2b/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_config_error",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 6778737338063550703021558468714583145408587294298112104001927364243732518510,
+    "full_name": "aes_unmasked:0.aes_config_error.6778737338063550703021558468714583145408587294298112104001927364243732518510",
+    "qual_name": "0.aes_config_error.6778737338063550703021558468714583145408587294298112104001927364243732518510",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_config_error/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 6778737338063550703021558468714583145408587294298112104001927364243732518510 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_config_error_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=6778737338063550703021558468714583145408587294298112104001927364243732518510 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=6778737338063550703021558468714583145408587294298112104001927364243732518510 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_config_error/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_config_error_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_config_error/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_config_error/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_nist_vectors",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 92733088908574021170977405418146355031809294891631718099086799678100581844768,
+    "full_name": "aes_unmasked:0.aes_nist_vectors.92733088908574021170977405418146355031809294891631718099086799678100581844768",
+    "qual_name": "0.aes_nist_vectors.92733088908574021170977405418146355031809294891631718099086799678100581844768",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_nist_vectors/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 92733088908574021170977405418146355031809294891631718099086799678100581844768 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_wake_up_test +UVM_TEST_SEQ=aes_nist_vectors_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=92733088908574021170977405418146355031809294891631718099086799678100581844768 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=92733088908574021170977405418146355031809294891631718099086799678100581844768 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_nist_vectors/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_wake_up_test uvm_test_seq=aes_nist_vectors_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_nist_vectors/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_nist_vectors/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_smoke",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 74918298967432459634386817584131313936788397243874361051927869617430818571946,
+    "full_name": "aes_unmasked:0.aes_smoke.74918298967432459634386817584131313936788397243874361051927869617430818571946",
+    "qual_name": "0.aes_smoke.74918298967432459634386817584131313936788397243874361051927869617430818571946",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_smoke/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 74918298967432459634386817584131313936788397243874361051927869617430818571946 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_smoke_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=74918298967432459634386817584131313936788397243874361051927869617430818571946 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=74918298967432459634386817584131313936788397243874361051927869617430818571946 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_smoke/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_smoke_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_smoke/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_smoke/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_stress",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 75958735362489001259257073868408417441506999793669870667283021894975143164453,
+    "full_name": "aes_unmasked:0.aes_stress.75958735362489001259257073868408417441506999793669870667283021894975143164453",
+    "qual_name": "0.aes_stress.75958735362489001259257073868408417441506999793669870667283021894975143164453",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_stress/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 75958735362489001259257073868408417441506999793669870667283021894975143164453 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_stress_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=75958735362489001259257073868408417441506999793669870667283021894975143164453 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=75958735362489001259257073868408417441506999793669870667283021894975143164453 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_stress/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_stress_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_stress/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/0.aes_stress/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_b2b",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 65775250801715161443172845460721769627929881903530207380211713242655057175018,
+    "full_name": "aes_unmasked:1.aes_b2b.65775250801715161443172845460721769627929881903530207380211713242655057175018",
+    "qual_name": "1.aes_b2b.65775250801715161443172845460721769627929881903530207380211713242655057175018",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_b2b/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 65775250801715161443172845460721769627929881903530207380211713242655057175018 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_b2b_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=65775250801715161443172845460721769627929881903530207380211713242655057175018 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=65775250801715161443172845460721769627929881903530207380211713242655057175018 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_b2b/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_b2b_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_b2b/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_b2b/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_config_error",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 63439762436995120063838093471266608233782780923539058087243143953280102838209,
+    "full_name": "aes_unmasked:1.aes_config_error.63439762436995120063838093471266608233782780923539058087243143953280102838209",
+    "qual_name": "1.aes_config_error.63439762436995120063838093471266608233782780923539058087243143953280102838209",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_config_error/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 63439762436995120063838093471266608233782780923539058087243143953280102838209 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_config_error_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=63439762436995120063838093471266608233782780923539058087243143953280102838209 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=63439762436995120063838093471266608233782780923539058087243143953280102838209 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_config_error/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_config_error_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_config_error/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_config_error/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_nist_vectors",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 12769748454994101178882615930896165475389960960122057332266028549101372329690,
+    "full_name": "aes_unmasked:1.aes_nist_vectors.12769748454994101178882615930896165475389960960122057332266028549101372329690",
+    "qual_name": "1.aes_nist_vectors.12769748454994101178882615930896165475389960960122057332266028549101372329690",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_nist_vectors/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 12769748454994101178882615930896165475389960960122057332266028549101372329690 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_wake_up_test +UVM_TEST_SEQ=aes_nist_vectors_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=12769748454994101178882615930896165475389960960122057332266028549101372329690 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=12769748454994101178882615930896165475389960960122057332266028549101372329690 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_nist_vectors/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_wake_up_test uvm_test_seq=aes_nist_vectors_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_nist_vectors/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_nist_vectors/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_smoke",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 27352218583017449571288070338787873785372668346023784015312101884847538137473,
+    "full_name": "aes_unmasked:1.aes_smoke.27352218583017449571288070338787873785372668346023784015312101884847538137473",
+    "qual_name": "1.aes_smoke.27352218583017449571288070338787873785372668346023784015312101884847538137473",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_smoke/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 27352218583017449571288070338787873785372668346023784015312101884847538137473 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_smoke_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=27352218583017449571288070338787873785372668346023784015312101884847538137473 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=27352218583017449571288070338787873785372668346023784015312101884847538137473 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_smoke/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_smoke_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_smoke/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_smoke/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_stress",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 63389408345563830722929187920517489545742951052963806711588971013716251269050,
+    "full_name": "aes_unmasked:1.aes_stress.63389408345563830722929187920517489545742951052963806711588971013716251269050",
+    "qual_name": "1.aes_stress.63389408345563830722929187920517489545742951052963806711588971013716251269050",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_stress/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 63389408345563830722929187920517489545742951052963806711588971013716251269050 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_stress_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=63389408345563830722929187920517489545742951052963806711588971013716251269050 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=63389408345563830722929187920517489545742951052963806711588971013716251269050 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_stress/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_stress_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_stress/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/1.aes_stress/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_b2b",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 36400417765667932559100979717874522759847062847969719747451970071058492636530,
+    "full_name": "aes_unmasked:2.aes_b2b.36400417765667932559100979717874522759847062847969719747451970071058492636530",
+    "qual_name": "2.aes_b2b.36400417765667932559100979717874522759847062847969719747451970071058492636530",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_b2b/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 36400417765667932559100979717874522759847062847969719747451970071058492636530 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_b2b_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=36400417765667932559100979717874522759847062847969719747451970071058492636530 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=36400417765667932559100979717874522759847062847969719747451970071058492636530 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_b2b/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_b2b_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_b2b/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_b2b/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_config_error",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 12337144651468316446218250033385360962405169042051061145877460587609721643351,
+    "full_name": "aes_unmasked:2.aes_config_error.12337144651468316446218250033385360962405169042051061145877460587609721643351",
+    "qual_name": "2.aes_config_error.12337144651468316446218250033385360962405169042051061145877460587609721643351",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_config_error/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 12337144651468316446218250033385360962405169042051061145877460587609721643351 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_config_error_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=12337144651468316446218250033385360962405169042051061145877460587609721643351 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=12337144651468316446218250033385360962405169042051061145877460587609721643351 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_config_error/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_config_error_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_config_error/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_config_error/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_nist_vectors",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 31218480867954744253402355597698870162294353586232426115317314495015620245227,
+    "full_name": "aes_unmasked:2.aes_nist_vectors.31218480867954744253402355597698870162294353586232426115317314495015620245227",
+    "qual_name": "2.aes_nist_vectors.31218480867954744253402355597698870162294353586232426115317314495015620245227",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_nist_vectors/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 31218480867954744253402355597698870162294353586232426115317314495015620245227 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_wake_up_test +UVM_TEST_SEQ=aes_nist_vectors_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=31218480867954744253402355597698870162294353586232426115317314495015620245227 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=31218480867954744253402355597698870162294353586232426115317314495015620245227 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_nist_vectors/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_wake_up_test uvm_test_seq=aes_nist_vectors_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_nist_vectors/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_nist_vectors/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_smoke",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 88114128209382352501442188946521124602302605372903379717337132696197148257441,
+    "full_name": "aes_unmasked:2.aes_smoke.88114128209382352501442188946521124602302605372903379717337132696197148257441",
+    "qual_name": "2.aes_smoke.88114128209382352501442188946521124602302605372903379717337132696197148257441",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_smoke/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 88114128209382352501442188946521124602302605372903379717337132696197148257441 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_smoke_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=88114128209382352501442188946521124602302605372903379717337132696197148257441 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=88114128209382352501442188946521124602302605372903379717337132696197148257441 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_smoke/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_smoke_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_smoke/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_smoke/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "aes_stress",
+    "job_type": "RunTest",
+    "target": "run",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": 67835998388799525620792524785705318125245261600328769931485381828440280916105,
+    "full_name": "aes_unmasked:2.aes_stress.67835998388799525620792524785705318125245261600328769931485381828440280916105",
+    "qual_name": "2.aes_stress.67835998388799525620792524785705318125245261600328769931485381828440280916105",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [
+      "aes_unmasked:default"
+    ],
+    "needs_all_dependencies_passing": true,
+    "weight": 1,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk run build_seed=None post_run_cmds='' pre_run_cmds='' proj_root=/home/kthakkar/opentitan run_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -simulate' run_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_stress/latest run_opts='+uvm_set_verbosity=uvm_test_top.env.scoreboard,_ALL_,UVM_MEDIUM,run +cdc_instrumentation_enabled=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -sv_seed 67835998388799525620792524785705318125245261600328769931485381828440280916105 -suppress vsim-8323 -permit_unmatched_virtual_intf +UVM_TESTNAME=aes_stress_test +UVM_TEST_SEQ=aes_stress_vseq -do /home/kthakkar/opentitan/hw/dv/tools/questa/sim.tcl' seed=67835998388799525620792524785705318125245261600328769931485381828440280916105 sw_build_cmd='python /home/kthakkar/opentitan/util/py/scripts/build_sw_collateral_for_sim.py --sw-images='\"'\"''\"'\"' --sw-build-opts='\"'\"''\"'\"' --sw-build-device= --seed=67835998388799525620792524785705318125245261600328769931485381828440280916105 --run-dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_stress/latest' sw_build_device='' sw_build_opts='' sw_images='' uvm_test=aes_stress_test uvm_test_seq=aes_stress_vseq",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_stress/latest",
+    "renew_odir": true,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/2.aes_stress/latest/run.log",
+    "pass_patterns": [
+      "^TEST PASSED (UVM_)?CHECKS$"
+    ],
+    "fail_patterns": [
+      "^UVM_ERROR\\s[^:].*$",
+      "^UVM_FATAL\\s[^:].*$",
+      "^UVM_WARNING\\s[^:].*$",
+      "^Assert failed: ",
+      "^\\s*Offending '.*'",
+      "^TEST FAILED (UVM_)?CHECKS$",
+      "^Error:.*$",
+      "^\\*\\* Error.*$"
+    ]
+  },
+  {
+    "name": "default",
+    "job_type": "CompileSim",
+    "target": "build",
+    "backend": null,
+    "resources": {
+      "QUESTA": 1
+    },
+    "seed": null,
+    "full_name": "aes_unmasked:default",
+    "qual_name": "default",
+    "block": {
+      "name": "aes",
+      "variant": "unmasked",
+      "commit": "03ea1c9d6603111c067b4f9074071d3725e30cbd",
+      "commit_short": "03ea1c9d66",
+      "dirty": false,
+      "branch": "master",
+      "url": "",
+      "revision_info": "GitHub Revision: [`03ea1c9d66`](https://github.com/lowrisc/opentitan/tree/03ea1c9d6603111c067b4f9074071d3725e30cbd)"
+    },
+    "tool": {
+      "name": "questa",
+      "version": ""
+    },
+    "workspace_cfg": {
+      "timestamp": "20260929_112854",
+      "project_root": "/home/kthakkar/opentitan",
+      "scratch_root": "/home/kthakkar/opentitan/scratch",
+      "scratch_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa"
+    },
+    "dependencies": [],
+    "needs_all_dependencies_passing": true,
+    "weight": 5,
+    "timeout_mins": 60.0,
+    "cmd": "make -f /home/kthakkar/opentitan/hw/dv/tools/dvsim/sim.mk build build_cmd='/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/qrun -optimize' build_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default build_opts='+define+UVM +define+UVM_NO_DEPRECATED +define+UVM_REGEX_NO_DPI +define+UVM_REG_ADDR_WIDTH=32 +define+UVM_REG_DATA_WIDTH=32 +define+UVM_REG_BYTENABLE_WIDTH=4 +define+SIMULATION +define+DUT_HIER=tb.dut -timescale 1ns/1ps -outdir /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/qrun.out -uvm -uvmhome /cadtools/mentor/Questa_2025.2/questasim/verilog_src/uvm-1.2 +incdir+/cadtools/mentor/Questa_2025.2/questasim/verilog_src/uvm-1.2/src /cadtools/mentor/Questa_2025.2/questasim/verilog_src/uvm-1.2/src/uvm_pkg.sv -sv_lib /cadtools/mentor/Questa_2025.2/questasim/uvm-1.2/linux_x86_64/uvm_dpi -mfcu -f /home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/fusesoc-work/lowrisc_dv_aes_sim_0.1.scr -top aes_bind -top aes_cov_bind -top sec_cm_prim_sparse_fsm_flop_bind -top sec_cm_prim_onehot_check_bind -top aes_err_injection_bind -top tb -voptargs=\"+acc=nr\" +define+EN_MASKING=0 +define+SBOX_IMPL=aes_pkg::SBoxImplCanright +define+EN_GCM=0' post_build_cmds='' post_build_opts='' pre_build_cmds='' proj_root=/home/kthakkar/opentitan sv_flist_gen_cmd=fusesoc sv_flist_gen_dir=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/fusesoc-work sv_flist_gen_opts='--cores-root /home/kthakkar/opentitan/hw run --mapping=lowrisc:prim_generic:all:0.1 --target=sim --work-root=/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/fusesoc-work --setup lowrisc:dv:aes_sim:0.1'",
+    "exports": {
+      "dv_root": "/home/kthakkar/opentitan/hw/dv",
+      "self_dir": "/home/kthakkar/opentitan/hw/ip/aes/dv",
+      "SIMULATOR": "questa",
+      "GUI": "0",
+      "GUI_DEBUG": "0",
+      "WAVES": "none",
+      "DUT_TOP": "aes",
+      "TB_TOP": "tb",
+      "dut_instance": "tb.dut",
+      "SCRATCH_PATH": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa",
+      "proj_root": "/home/kthakkar/opentitan"
+    },
+    "dry_run": false,
+    "interactive": false,
+    "odir": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default",
+    "renew_odir": false,
+    "log_path": "/home/kthakkar/opentitan/scratch/master/aes_unmasked-sim-questa/default/build.log",
+    "pass_patterns": [],
+    "fail_patterns": [
+      "^## \\*\\* Error.*$",
+      "^\\*\\* Error.*$"
+    ]
+  }
+]
